@@ -1,70 +1,61 @@
-# Getting Started with Create React App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+# PriceWatch Lite - Frontend
 
-## Available Scripts
+Este projeto é o frontend do PriceWatch Lite, uma aplicação para monitoramento e visualização de preços de produtos. Desenvolvido em React, ele permite acompanhar variações de preços, consultar produtos e visualizar históricos recentes de preços.
 
-In the project directory, you can run:
+## Funcionalidades
 
-### `npm start`
+- Visualização de produtos cadastrados
+- Consulta de preços e histórico recente
+- Interface simples e responsiva
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Pré-requisitos
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- [Node.js](https://nodejs.org/) (versão recomendada: 18 ou superior)
+- [npm](https://www.npmjs.com/) (geralmente instalado junto com o Node.js)
 
-### `npm test`
+## Como executar o projeto em modo de desenvolvimento
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+1. **Clone o repositório**
+	```bash
+	git clone <url-do-repositorio>
+	```
+	Acesse a pasta do projeto:
+	```bash
+	cd pricewatch-frontend
+	```
 
-### `npm run build`
+2. **Instale as dependências**
+	```bash
+	npm install
+	```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+3. **Execute o projeto**
+	```bash
+	npm start
+	```
+	O aplicativo será iniciado em modo de desenvolvimento. Abra [http://localhost:3000](http://localhost:3000) no navegador para visualizar.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+4. **Alterações em tempo real**
+	Qualquer alteração nos arquivos do projeto será refletida automaticamente no navegador.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Scripts disponíveis
 
-### `npm run eject`
+- `npm start` - Inicia o servidor de desenvolvimento
+- `npm run build` - Gera uma versão de produção na pasta `build`
+- `npm test` - Executa os testes (se houver)
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## Estrutura de pastas
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+- `src/` - Código-fonte principal
+  - `api/` - Funções de integração com APIs
+  - `pages/` - Páginas da aplicação
+  - `styles/` - Arquivos de estilo CSS
+- `public/` - Arquivos públicos e estáticos
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## Observações
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+- Certifique-se de que o backend do PriceWatch Lite esteja rodando e acessível.
 
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
+Projeto desenvolvido com [Create React App](https://github.com/facebook/create-react-app).
